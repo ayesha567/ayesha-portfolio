@@ -27,6 +27,11 @@ export default function Hero() {
             <a
               href={`${import.meta.env.BASE_URL}resume.pdf`}
               download="Ayesha-Riaz.pdf"
+            {/* Put your CV at public/Ayesha-CV.pdf */} 
+            ></a>
+            <a
+              href="/public/Ayesha-Riaz.pdf"
+              download
               className="btn btn--outline"
             >
               Download CV <Download size={14} />

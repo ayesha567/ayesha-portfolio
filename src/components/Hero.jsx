@@ -22,8 +22,7 @@ export default function Hero() {
             <a href="#projects" className="btn btn--primary">
               View My Work <ArrowUpRight size={14} />
             </a>
-            {/* Put your CV at public/Ayesha-CV.pdf */}
-           
+            {/* Put your CV at public/Ayesha-CV.pdf */} 
             <a
               href="/public/Ayesha Riaz-Resume.pdf"
               download

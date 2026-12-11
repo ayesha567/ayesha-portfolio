@@ -31,13 +31,6 @@ export default function Hero() {
             >
               Download CV <Download size={14} />
             </a>
-            {/* <a
-              href="/public/Ayesha Riaz-Resume.pdf"
-              download
-              className="btn btn--outline"
-            >
-              Download CV <Download size={14} />
-            </a> */}
           </div>
 
           <p className="eyebrow hero__tech-label">Technologies I work with</p>

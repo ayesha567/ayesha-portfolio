@@ -23,13 +23,21 @@ export default function Hero() {
               View My Work <ArrowUpRight size={14} />
             </a>
             {/* Put your CV at public/Ayesha-CV.pdf */}
+
             <a
+              href={`${import.meta.env.BASE_URL}resume.pdf`}
+              download="Ayesha-Riaz.pdf"
+              className="btn btn--outline"
+            >
+              Download CV <Download size={14} />
+            </a>
+            {/* <a
               href="/public/Ayesha Riaz-Resume.pdf"
               download
               className="btn btn--outline"
             >
               Download CV <Download size={14} />
-            </a>
+            </a> */}
           </div>
 
           <p className="eyebrow hero__tech-label">Technologies I work with</p>

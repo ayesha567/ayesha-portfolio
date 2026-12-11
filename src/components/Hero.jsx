@@ -24,7 +24,7 @@ export default function Hero() {
             </a>
             {/* Put your CV at public/Ayesha-CV.pdf */} 
             <a
-              href="/public/Ayesha Riaz-Resume.pdf"
+              href="/public/Ayesha-Riaz.pdf"
               download
               className="btn btn--outline"
             >
